@@ -1,0 +1,1 @@
+console.log('Servidor ejecutandose con nodemon');   
